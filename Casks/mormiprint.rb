@@ -1,5 +1,5 @@
 cask "mormiprint" do
-  version "0.8.2"
+  version "0.9.0"
 
   name "mormiPrint"
   desc "Scan pages of documents from network scanners (eSCL / AirScan)"
@@ -11,7 +11,7 @@ cask "mormiprint" do
   end
 
   on_macos do
-    sha256 "7e12d284e15f699e44d5b94e561a79536453161b5b021dcad333f96e0c59b64c"
+    sha256 "e2756c526248c5bf6cc8ecd2bae22c6f61b6e09c75b37f45f4d9799d5e4f4a2e"
 
     url "https://github.com/mormitech/mormiprint/releases/download/v#{version}/mormiprint-#{version}-macos-arm64.zip"
 
@@ -37,7 +37,7 @@ cask "mormiprint" do
   end
 
   on_linux do
-    sha256 "84a3352ca54e05a4c93f3e914c799f672ae436867ded6f82beb39a25bb9fb44d"
+    sha256 "f8f7bc165545958e2c60eb91b4790a4f7476498fc9b88af2d451761e6641df8f"
 
     url "https://github.com/mormitech/mormiprint/releases/download/v#{version}/mormiprint-#{version}-linux-x64.tar.gz"
 
