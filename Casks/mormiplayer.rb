@@ -1,5 +1,5 @@
 cask "mormiplayer" do
-  version "0.9.2"
+  version "0.9.4"
 
   name "mormiPlayer"
   desc "MPC-HC style video player for macOS, Windows and Linux, on libmpv"
@@ -11,7 +11,7 @@ cask "mormiplayer" do
   end
 
   on_macos do
-    sha256 "63f0d5cdc0b984cf27bfad0c608381adb2166b8707d43a446f5c4b52a996c5c6"
+    sha256 "62c3cdda904a94a7fc359ddea0ffbf46e689127147759901646fc289c6323602"
 
     url "https://github.com/mormitech/mormiPlayer/releases/download/v#{version}/mormiPlayer-macos-arm64.zip"
 
@@ -33,7 +33,7 @@ cask "mormiplayer" do
   end
 
   on_linux do
-    sha256 "2287a0dce4ea930f79f7f73bcdb049118eb7093b440e83ea098c9e44449f043b"
+    sha256 "b3e41a6a7ff970b4652fa0ff3f287230717eead617d18b00337d52c54bd28491"
 
     url "https://github.com/mormitech/mormiPlayer/releases/download/v#{version}/mormiPlayer-linux-x64.tar.gz"
 
