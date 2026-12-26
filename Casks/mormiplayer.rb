@@ -1,5 +1,5 @@
 cask "mormiplayer" do
-  version "0.5.0"
+  version "0.7.0"
 
   name "mormiPlayer"
   desc "MPC-HC style video player for macOS, Windows and Linux, on libmpv"
@@ -11,7 +11,7 @@ cask "mormiplayer" do
   end
 
   on_macos do
-    sha256 "6db1310ed53290f2c31987d543b7b2d95185b6d13eef18d2ad60d348364ead77"
+    sha256 "3d99843d7a900560f7ed50a0900dbf5ab0bc349a32f965e147f9f0922ba17a9f"
 
     url "https://github.com/mormitech/mormiPlayer/releases/download/v#{version}/mormiPlayer-macos-arm64.zip"
 
@@ -19,8 +19,7 @@ cask "mormiplayer" do
     depends_on macos: :monterey
 
     app "mormiPlayer.app"
-    # A mormiplayer command for the terminal comes with the next release: 0.5.0 looks for its
-    # bundled libmpv next to the link instead of inside the app.
+    binary "#{appdir}/mormiPlayer.app/Contents/MacOS/mormiplayer"
 
     # The app is not notarized yet, so Gatekeeper would block its first launch; clear the quarantine flag it got
     # when it was downloaded. (A third-party tap may do this; the main homebrew-cask repository does not allow it.)
@@ -34,7 +33,7 @@ cask "mormiplayer" do
   end
 
   on_linux do
-    sha256 "ce3886bde31c13107947e3d35b862effa4b2a095798dd663bfa916a369233f96"
+    sha256 "09984c11e242bb621bf5a86d83fe2f9ab4e94dafa7963fa97f2bc19858611de6"
 
     url "https://github.com/mormitech/mormiPlayer/releases/download/v#{version}/mormiPlayer-linux-x64.tar.gz"
 
