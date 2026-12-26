@@ -40,6 +40,18 @@ It is one cask for macOS (Apple silicon, the app) and Linux (x64, the binary; ne
 The cask is generated from a published release: in the mormiview repository, `node scripts/make-cask.mjs > ../homebrew-tap/Casks/mormiview.rb`.
 The app is not notarized yet, so the cask clears the download quarantine flag after installing.
 
+## mormiPlayer
+
+[mormiPlayer](https://github.com/mormitech/mormiPlayer) is an MPC-HC style video player on libmpv: the same menus and shortcuts, and it plays nearly everything.
+
+```
+brew install mormitech/tap/mormiplayer
+```
+
+It is one cask for macOS (Apple silicon, the app) and Linux (x64, the binary; libmpv and FFmpeg are in the package; needs glibc 2.39 or newer).
+The cask's hashes come from the release's `SHA256SUMS.txt`.
+The app is not notarized yet, so the cask clears the download quarantine flag after installing.
+
 ## mctwain
 
 Homebrew tap for [mctwain](https://github.com/mormitech/mctwain), a local helper that lets web pages scan from
