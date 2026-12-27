@@ -52,6 +52,18 @@ It is one cask for macOS (Apple silicon, the app) and Linux (x64, the binary; li
 The cask's hashes come from the release's `SHA256SUMS.txt`.
 The app is not notarized yet, so the cask clears the download quarantine flag after installing.
 
+## DOSlib
+
+[DOSlib](https://github.com/mormitech/dos-library) is a library for your folder of old DOS games: it runs each game with an open-source remake or DOSBox.
+
+```
+brew install mormitech/tap/doslib
+```
+
+It is a cask for macOS (Apple silicon and Intel, the app). For Linux and Windows, use the installers from the [releases](https://github.com/mormitech/dos-library/releases).
+For a new release, change `version` and `sha256` in `Casks/doslib.rb`; the hash is the one GitHub shows for the `.dmg`.
+The app is not notarized yet, so the cask clears the download quarantine flag after installing.
+
 ## mctwain
 
 Homebrew tap for [mctwain](https://github.com/mormitech/mctwain), a local helper that lets web pages scan from
