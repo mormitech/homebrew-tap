@@ -1,5 +1,5 @@
 cask "mormiview" do
-  version "0.60.0"
+  version "0.61.0"
 
   name "mormiView"
   desc "Picture viewer and small editor with GIF frames and a chat for Claude"
@@ -11,7 +11,7 @@ cask "mormiview" do
   end
 
   on_macos do
-    sha256 "c947a89b3764ca99ce98919d485805d6fae6b43e3e1458f77aa2a239ff7ee58d"
+    sha256 "731f007eb4736d6daa7e17a792dd5fb25621c124b90f2b9d6ffec4a9a4cdb225"
 
     url "https://github.com/mormitech/mormiview/releases/download/v#{version}/mormiview-#{version}-macos-arm64.zip"
 
@@ -34,7 +34,7 @@ cask "mormiview" do
   end
 
   on_linux do
-    sha256 "1dbd959e3d0e8ddc72363eae505d08495d3534dbe4895938a5acabc21dc85dd5"
+    sha256 "4a17db37f39dc5bdd3e8c6897b115eb768b1703b5ed14ae5c168d6d2ba8b7197"
 
     url "https://github.com/mormitech/mormiview/releases/download/v#{version}/mormiview-#{version}-linux-x64.tar.gz"
 
